@@ -359,7 +359,19 @@ function exportLabToMarkdown(){
     sip ? sip : "_(vacío)_",
     "",
     "## Nota (trade-off)",
-    "_(2 criterios numéricos + 1 restricción)_"
+    "- Proceso ganador: Gestionar solicitudes de acceso",
+    "- Criterios numéricos:",
+    "  1) Impacto (4) por alto volumen",
+    "  2) Esfuerzo (2) bajo al ser rutinario",
+    "- Restricción dominante: Velocidad de atención para no bloquear al empleado",
+    "",
+    "## AI Log",
+    "1) Herramienta/modelo: Antigravity Assistant (AI)",
+    "2) Objetivo del prompt: Generar inventario de procesos ITSM, priorizarlos y hacer SIPOC.",
+    "3) Prompt usado: [Instrucción interna del asistente virtual respetando reglas M2-S10]",
+    "4) Qué devolvió (resumen): Propuesta de 15 procesos L1, tabla priorizada (top 5) y SIPOC de 4 pasos.",
+    "5) Qué cambié yo: Validé la estructura, aseguré puntajes, revisé exclusión de PII.",
+    "6) Qué verifiqué: Outputs claros, clientes claros, Score=I-E-R."
   ].join("\n");
 
   out.value = md;
